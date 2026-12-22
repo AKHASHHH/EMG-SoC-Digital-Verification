@@ -25,6 +25,22 @@ This portfolio contains technology-independent design and verification sources a
 
 Movement and safety UVM reported zero runtime warnings, errors or fatals. The 100% functional coverage claim applies only to the three movement-command bins. No full-design functional or code coverage closure is claimed. All figures above are historical archived runs in Synopsys VCS; this portfolio release has not independently rerun them.
 
+## Verification screenshots
+
+Original Synopsys Verdi waveforms and VCS regression-output screenshots from the project are included, cropped to remove personal login details and environment paths. Signal values, timings and test results remain unchanged.
+
+### Full digital regression — 30 checks passed, 0 failed
+
+![Full digital regression: 30 PASS, 0 FAIL](screenshots/full_digital_extended_safety_30pass.png)
+
+### FLEX to EXTEND transition
+
+![Full digital command transition and position feedback](screenshots/full_digital_flex_to_extend_transition.png)
+
+The trace shows commands transitioning from FLEX (1) through REST (0) to EXTEND (2), the target moving from 768 to 256 via 512, and the simulated joint responding through PWM. The safety flags stay inactive in this view.
+
+[View all nine original verification screenshots with captions](screenshots/README.md).
+
 ## System architecture
 
 ```mermaid
@@ -142,7 +158,7 @@ Maximum endpoint tracking error = 4/1023 = **0.39% full scale**, in the determin
 ├── tb/                  Block, integration, replay and full-top testbenches
 ├── uvm/                 UVM agent/environment and regression tests
 ├── results/             Sanitized historical evidence
-└── screenshots/         Plot reconstructed from logged checkpoints
+└── screenshots/         Original verification captures and reconstructed plot
 ```
 
 ## Running RTL tests
@@ -186,4 +202,4 @@ For the safety UVM, replace the UVM top with tb_emg_safety_uvm and the UVM input
 - Separate core-level results from full electrical mixed-signal integration.
 - The UVM archive predates a port-only testbench cleanup; the latest source explicitly leaves the unused reset output open. No new UVM rerun is claimed.
 
-This repository is a portfolio snapshot of the team project, with individual contributions credited. The original team archive, physical design IP, vendor models, foundry-specific reports and raw EDA screenshots are intentionally excluded. See [results/README.md](results/README.md) for evidence provenance.
+This repository is a portfolio snapshot of the team project, with individual contributions credited. The original team archive, physical design IP, vendor models, foundry-specific reports and backend EDA screenshots are intentionally excluded. See [results/README.md](results/README.md) for evidence provenance.
