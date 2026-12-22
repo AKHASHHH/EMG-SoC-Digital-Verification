@@ -1,0 +1,20 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+Loaded 10 analog reference frames
+PASS: Frame=0 Channel=1 ADC=448
+PASS: Frame=1 Channel=0 ADC=582
+PASS: Frame=2 Channel=1 ADC=406
+PASS: Frame=3 Channel=0 ADC=594
+PASS: Frame=4 Channel=1 ADC=399
+PASS: Frame=5 Channel=0 ADC=596
+PASS: Frame=6 Channel=1 ADC=398
+PASS: Frame=7 Channel=0 ADC=597
+PASS: Frame=8 Channel=1 ADC=398
+PASS: Frame=9 Channel=0 ADC=597
+========== ANALOG TO DIGITAL REPLAY ==========
+Waveform rows: 16001
+Expected frames: 10
+Received frames: 10
+PASS frames: 10
+FAIL frames: 0
+==============================================
+@@@ANALOG_DIGITAL_REPLAY_PASS

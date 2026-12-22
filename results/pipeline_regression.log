@@ -1,0 +1,10 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+PASS: REST baseline | A_ENV=0 B_ENV=0 CMD=0
+PASS: Muscle A -> FLEX | A_ENV=240 B_ENV=0 CMD=1
+PASS: Muscle B -> EXTEND | A_ENV=2 B_ENV=240 CMD=2
+PASS: Return to REST | A_ENV=0 B_ENV=0 CMD=0
+======================================
+PIPELINE CHECKS: 4 PASS, 0 FAIL
+Paired decision events: 1340
+======================================
+EMG PIPELINE INTEGRATION PASSED

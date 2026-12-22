@@ -1,0 +1,123 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+PASS: Initial reset | A=0 B=0 VALID=0 CMD=00
+PASS: Low activity | A=5 B=4 VALID=1 CMD=00
+PASS: Flex | A=30 B=10 VALID=1 CMD=01
+PASS: Extend | A=10 B=30 VALID=1 CMD=10
+PASS: Ambiguous | A=25 B=23 VALID=1 CMD=00
+PASS: Below threshold | A=12 B=3 VALID=1 CMD=00
+PASS: Flex boundary | A=20 B=15 VALID=1 CMD=01
+PASS: Extend boundary | A=15 B=20 VALID=1 CMD=10
+PASS: Below margin | A=20 B=16 VALID=1 CMD=00
+PASS: Maximum flex | A=1023 B=0 VALID=1 CMD=01
+PASS: Maximum extend | A=0 B=1023 VALID=1 CMD=10
+PASS: Set FLEX | A=80 B=10 VALID=1 CMD=01
+PASS: Hold FLEX | A=10 B=80 VALID=0 CMD=01
+PASS: Hold FLEX again | A=0 B=0 VALID=0 CMD=01
+PASS: Update EXTEND | A=10 B=80 VALID=1 CMD=10
+PASS: Hold EXTEND | A=80 B=10 VALID=0 CMD=10
+PASS: Asynchronous reset | A=80 B=10 VALID=0 CMD=00
+PASS: Recover after reset | A=40 B=5 VALID=1 CMD=01
+PASS: Random test 0 | A=785 B=533 VALID=0 CMD=01
+PASS: Random test 1 | A=170 B=898 VALID=0 CMD=01
+PASS: Random test 2 | A=767 B=899 VALID=1 CMD=10
+PASS: Random test 3 | A=567 B=43 VALID=0 CMD=10
+PASS: Random test 4 | A=221 B=800 VALID=0 CMD=10
+PASS: Random test 5 | A=907 B=358 VALID=1 CMD=01
+PASS: Random test 6 | A=952 B=719 VALID=0 CMD=01
+PASS: Random test 7 | A=343 B=706 VALID=1 CMD=10
+PASS: Random test 8 | A=187 B=51 VALID=0 CMD=10
+PASS: Random test 9 | A=240 B=495 VALID=1 CMD=10
+PASS: Random test 10 | A=142 B=309 VALID=0 CMD=10
+PASS: Random test 11 | A=370 B=1013 VALID=0 CMD=10
+PASS: Random test 12 | A=128 B=413 VALID=0 CMD=10
+PASS: Random test 13 | A=1001 B=571 VALID=1 CMD=01
+PASS: Random test 14 | A=324 B=590 VALID=0 CMD=01
+PASS: Random test 15 | A=428 B=969 VALID=0 CMD=01
+PASS: Random test 16 | A=227 B=789 VALID=1 CMD=10
+PASS: Random test 17 | A=772 B=996 VALID=1 CMD=10
+PASS: Random test 18 | A=393 B=555 VALID=1 CMD=10
+PASS: Random test 19 | A=3 B=457 VALID=1 CMD=10
+PASS: Random test 20 | A=214 B=911 VALID=1 CMD=10
+PASS: Random test 21 | A=89 B=981 VALID=0 CMD=10
+PASS: Random test 22 | A=229 B=276 VALID=1 CMD=10
+PASS: Random test 23 | A=457 B=717 VALID=0 CMD=10
+PASS: Random test 24 | A=370 B=874 VALID=1 CMD=10
+PASS: Random test 25 | A=491 B=964 VALID=0 CMD=10
+PASS: Random test 26 | A=219 B=954 VALID=1 CMD=10
+PASS: Random test 27 | A=297 B=192 VALID=0 CMD=10
+PASS: Random test 28 | A=589 B=284 VALID=1 CMD=01
+PASS: Random test 29 | A=136 B=924 VALID=0 CMD=01
+PASS: Random test 30 | A=647 B=749 VALID=0 CMD=01
+PASS: Random test 31 | A=361 B=481 VALID=1 CMD=10
+PASS: Random test 32 | A=525 B=446 VALID=0 CMD=10
+PASS: Random test 33 | A=817 B=153 VALID=0 CMD=10
+PASS: Random test 34 | A=680 B=150 VALID=0 CMD=10
+PASS: Random test 35 | A=279 B=401 VALID=1 CMD=10
+PASS: Random test 36 | A=879 B=121 VALID=1 CMD=01
+PASS: Random test 37 | A=195 B=711 VALID=1 CMD=10
+PASS: Random test 38 | A=442 B=125 VALID=0 CMD=10
+PASS: Random test 39 | A=693 B=179 VALID=0 CMD=10
+PASS: Random test 40 | A=1004 B=662 VALID=1 CMD=01
+PASS: Random test 41 | A=109 B=245 VALID=1 CMD=10
+PASS: Random test 42 | A=83 B=415 VALID=0 CMD=10
+PASS: Random test 43 | A=37 B=590 VALID=1 CMD=10
+PASS: Random test 44 | A=236 B=278 VALID=0 CMD=10
+PASS: Random test 45 | A=661 B=939 VALID=0 CMD=10
+PASS: Random test 46 | A=157 B=454 VALID=1 CMD=10
+PASS: Random test 47 | A=642 B=831 VALID=0 CMD=10
+PASS: Random test 48 | A=57 B=140 VALID=0 CMD=10
+PASS: Random test 49 | A=360 B=85 VALID=0 CMD=10
+PASS: Random test 50 | A=409 B=1002 VALID=1 CMD=10
+PASS: Random test 51 | A=455 B=263 VALID=1 CMD=01
+PASS: Random test 52 | A=1000 B=366 VALID=0 CMD=01
+PASS: Random test 53 | A=920 B=508 VALID=1 CMD=01
+PASS: Random test 54 | A=472 B=372 VALID=1 CMD=01
+PASS: Random test 55 | A=796 B=969 VALID=0 CMD=01
+PASS: Random test 56 | A=363 B=983 VALID=1 CMD=10
+PASS: Random test 57 | A=792 B=1018 VALID=0 CMD=10
+PASS: Random test 58 | A=959 B=290 VALID=1 CMD=01
+PASS: Random test 59 | A=550 B=120 VALID=1 CMD=01
+PASS: Random test 60 | A=617 B=168 VALID=1 CMD=01
+PASS: Random test 61 | A=120 B=223 VALID=0 CMD=01
+PASS: Random test 62 | A=820 B=371 VALID=0 CMD=01
+PASS: Random test 63 | A=136 B=45 VALID=0 CMD=01
+PASS: Random test 64 | A=871 B=645 VALID=1 CMD=01
+PASS: Random test 65 | A=848 B=623 VALID=0 CMD=01
+PASS: Random test 66 | A=369 B=762 VALID=1 CMD=10
+PASS: Random test 67 | A=304 B=4 VALID=1 CMD=01
+PASS: Random test 68 | A=174 B=1 VALID=1 CMD=01
+PASS: Random test 69 | A=303 B=496 VALID=0 CMD=01
+PASS: Random test 70 | A=113 B=694 VALID=1 CMD=10
+PASS: Random test 71 | A=177 B=564 VALID=0 CMD=10
+PASS: Random test 72 | A=542 B=846 VALID=1 CMD=10
+PASS: Random test 73 | A=255 B=649 VALID=1 CMD=10
+PASS: Random test 74 | A=207 B=333 VALID=1 CMD=10
+PASS: Random test 75 | A=424 B=993 VALID=1 CMD=10
+PASS: Random test 76 | A=108 B=180 VALID=0 CMD=10
+PASS: Random test 77 | A=753 B=967 VALID=0 CMD=10
+PASS: Random test 78 | A=723 B=413 VALID=0 CMD=10
+PASS: Random test 79 | A=405 B=663 VALID=1 CMD=10
+PASS: Random test 80 | A=478 B=38 VALID=0 CMD=10
+PASS: Random test 81 | A=265 B=849 VALID=0 CMD=10
+PASS: Random test 82 | A=983 B=536 VALID=0 CMD=10
+PASS: Random test 83 | A=124 B=258 VALID=0 CMD=10
+PASS: Random test 84 | A=827 B=937 VALID=0 CMD=10
+PASS: Random test 85 | A=78 B=382 VALID=1 CMD=10
+PASS: Random test 86 | A=742 B=540 VALID=0 CMD=10
+PASS: Random test 87 | A=198 B=907 VALID=0 CMD=10
+PASS: Random test 88 | A=998 B=367 VALID=0 CMD=10
+PASS: Random test 89 | A=928 B=199 VALID=0 CMD=10
+PASS: Random test 90 | A=823 B=255 VALID=1 CMD=01
+PASS: Random test 91 | A=360 B=853 VALID=1 CMD=10
+PASS: Random test 92 | A=340 B=947 VALID=0 CMD=10
+PASS: Random test 93 | A=855 B=717 VALID=1 CMD=01
+PASS: Random test 94 | A=403 B=561 VALID=1 CMD=10
+PASS: Random test 95 | A=604 B=502 VALID=0 CMD=10
+PASS: Random test 96 | A=882 B=19 VALID=1 CMD=01
+PASS: Random test 97 | A=805 B=827 VALID=1 CMD=10
+PASS: Random test 98 | A=54 B=718 VALID=0 CMD=10
+PASS: Random test 99 | A=976 B=926 VALID=1 CMD=01
+================================
+TEST SUMMARY: 118 PASS, 0 FAIL
+================================
+Activation detector verification PASSED

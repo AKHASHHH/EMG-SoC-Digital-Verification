@@ -1,0 +1,8 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+[TEST 1 - FLEX]         target=768, pos_fb=766, err=0.20%, pwm_duty=0
+[TEST 2 - FLEX->EXTEND] target=256, pos_fb=258, err=0.20%, pwm_duty=0
+[TEST 3 - REST Safe]    target=512, pos_fb=510, err=0.20%, pwm_duty=0
+[TEST 4 - WDT Fault]    no false trip on normal gaps; latched safe_stop at 96 clks (1.5 ms)
+[TEST 5 - ADC Fault]    zero-cycle cutoff, latch, and clear verified
+[TEST 6 - Limit Fault]  hard-limit cutoff and guarded clear verified
+@@@PASS

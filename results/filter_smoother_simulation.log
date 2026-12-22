@@ -1,0 +1,5 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+[TEST 1 - DC Rejection] env_ch_a=0, env_ch_b=0
+[TEST 2 - 60 Hz Notch]  env_ch_a=1, env_ch_b=0
+[TEST 3 - EMG Burst]    env_ch_a=173, env_ch_b=0, detect_latency=28.0 ms
+@@@PASS

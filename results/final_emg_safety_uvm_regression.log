@@ -1,0 +1,34 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+UVM_INFO @ 0: reporter [RNTST] Running test emg_safety_uvm_test...
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 17187503000: uvm_test_top [SAFETY_PASS] Initial 60 ADC frames decoded
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 17187503000: uvm_test_top [SAFETY_PASS] Normal traffic does not cause safe stop
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 17203127000: uvm_test_top [SAFETY_PASS] External fault causes immediate safe stop
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 17203127000: uvm_test_top [SAFETY_PASS] External fault forces PWM low
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 17210939500: uvm_test_top [SAFETY_PASS] External fault remains latched
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 17226563500: uvm_test_top [SAFETY_PASS] External fault clears after recovery
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 18945313500: uvm_test_top [SAFETY_PASS] Watchdog detects missing ADC decisions
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 18945313500: uvm_test_top [SAFETY_PASS] Watchdog shuts down motor drive
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 18960938500: uvm_test_top [SAFETY_PASS] Watchdog fault cannot clear while active
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 24968753000: uvm_test_top [SAFETY_PASS] Watchdog clears when ADC resumes
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 24968753000: uvm_test_top [SAFETY_PASS] Watchdog shutdown remains latched
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 24992188500: uvm_test_top [SAFETY_PASS] Watchdog latch clears after healthy traffic
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 25007813500: uvm_test_top [SAFETY_PASS] Out-of-range motor position detected
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 25007813500: uvm_test_top [SAFETY_PASS] Hard limit shuts down PWM
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 25023438500: uvm_test_top [SAFETY_PASS] Hard-limit fault cannot clear while active
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 25039063500: uvm_test_top [SAFETY_PASS] Hard-limit condition removed
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 25054688500: uvm_test_top [SAFETY_PASS] Hard-limit latch clears after recovery
+UVM_INFO uvm/emg_safety_uvm_tb.sv(74) @ 25054688500: uvm_test_top [SAFETY_PASS] All 84 UVM ADC frames decoded
+UVM_INFO uvm/emg_safety_uvm_tb.sv(239) @ 25054688500: uvm_test_top [SAFETY_UVM_SUMMARY] Safety checks=18 passed, 0 failed; ADC=84/84
+UVM_INFO uvm/emg_full_uvm_tb.sv(349) @ 25054688500: uvm_test_top.env.sb [ADC_UVM_PASS] 84/84 ADC frames correctly decoded
+--- UVM Report Summary ---
+** Report counts by severity
+UVM_INFO :   22
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[ADC_UVM_PASS]     1
+[RNTST]     1
+[SAFETY_PASS]    18
+[SAFETY_UVM_SUMMARY]     1
+[TEST_DONE]     1

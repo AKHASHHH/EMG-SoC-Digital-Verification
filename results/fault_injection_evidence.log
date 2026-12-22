@@ -1,0 +1,32 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+PASS: Initial reset | A=0 B=0 VALID=0 CMD=00
+PASS: Low activity | A=5 B=4 VALID=1 CMD=00
+Error: "tb/tb_activation_detector.sv", 62: tb_activation_detector.compare: at time 56000 ps
+FAIL: Flex | Expected=01 Actual=11
+"sva/activation_detector_sva.sv", 10: tb_activation_detector.dut.sva_inst.ap_legal_command: started at 65000ps failed at 65000ps
+	Offending '(command inside {2'b0, 2'b1, 2'b10})'
+Error: "sva/activation_detector_sva.sv", 10: tb_activation_detector.dut.sva_inst.ap_legal_command: at time 65000 ps
+Illegal activation command
+PASS: Extend | A=10 B=30 VALID=1 CMD=10
+PASS: Ambiguous | A=25 B=23 VALID=1 CMD=00
+PASS: Below threshold | A=12 B=3 VALID=1 CMD=00
+Error: "tb/tb_activation_detector.sv", 62: tb_activation_detector.compare: at time 96000 ps
+FAIL: Flex boundary | Expected=01 Actual=11
+"sva/activation_detector_sva.sv", 10: tb_activation_detector.dut.sva_inst.ap_legal_command: started at 105000ps failed at 105000ps
+	Offending '(command inside {2'b0, 2'b1, 2'b10})'
+Error: "sva/activation_detector_sva.sv", 10: tb_activation_detector.dut.sva_inst.ap_legal_command: at time 105000 ps
+Illegal activation command
+PASS: Extend boundary | A=15 B=20 VALID=1 CMD=10
+PASS: Below margin | A=20 B=16 VALID=1 CMD=00
+Error: "tb/tb_activation_detector.sv", 62: tb_activation_detector.compare: at time 126000 ps
+FAIL: Maximum flex | Expected=01 Actual=11
+"sva/activation_detector_sva.sv", 10: tb_activation_detector.dut.sva_inst.ap_legal_command: started at 135000ps failed at 135000ps
+	Offending '(command inside {2'b0, 2'b1, 2'b10})'
+Error: "sva/activation_detector_sva.sv", 10: tb_activation_detector.dut.sva_inst.ap_legal_command: at time 135000 ps
+Illegal activation command
+PASS: Maximum extend | A=0 B=1023 VALID=1 CMD=10
+Error: "tb/tb_activation_detector.sv", 62: tb_activation_detector.compare: at time 146000 ps
+FAIL: Set FLEX | Expected=01 Actual=11
+[Repeated failure lines omitted. Final summary follows.]
+TEST SUMMARY: 79 PASS, 39 FAIL
+Verification FAILED

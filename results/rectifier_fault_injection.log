@@ -1,0 +1,32 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+PASS: Initial reset | A=0 B=0 OUT_A=0 OUT_B=0 VALID=0
+Error: "tb/tb_emg_rectifier.sv", 56: tb_emg_rectifier.compare: at time 46000 ps
+FAIL: Both positive | Expected A=100 B=200 V=1 | Actual A=101 B=200 V=1
+"sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: started at 45000ps failed at 55000ps
+	Offending '(emg_a_out == (($signed($past(emg_a_in)) < 0) ? (-$signed({$past(emg_a_in[(WIDTH - 1)]), $past(emg_a_in)})) : $unsigned($past(emg_a_in))))'
+Error: "sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: at time 55000 ps
+Channel A rectification mismatch
+Error: "tb/tb_emg_rectifier.sv", 56: tb_emg_rectifier.compare: at time 56000 ps
+FAIL: Both negative | Expected A=100 B=200 V=1 | Actual A=101 B=200 V=1
+"sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: started at 55000ps failed at 65000ps
+	Offending '(emg_a_out == (($signed($past(emg_a_in)) < 0) ? (-$signed({$past(emg_a_in[(WIDTH - 1)]), $past(emg_a_in)})) : $unsigned($past(emg_a_in))))'
+Error: "sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: at time 65000 ps
+Channel A rectification mismatch
+Error: "tb/tb_emg_rectifier.sv", 56: tb_emg_rectifier.compare: at time 66000 ps
+FAIL: Mixed signs | Expected A=123 B=456 V=1 | Actual A=124 B=456 V=1
+"sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: started at 65000ps failed at 75000ps
+	Offending '(emg_a_out == (($signed($past(emg_a_in)) < 0) ? (-$signed({$past(emg_a_in[(WIDTH - 1)]), $past(emg_a_in)})) : $unsigned($past(emg_a_in))))'
+Error: "sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: at time 75000 ps
+Channel A rectification mismatch
+Error: "tb/tb_emg_rectifier.sv", 56: tb_emg_rectifier.compare: at time 76000 ps
+FAIL: Opposite signs | Expected A=321 B=321 V=1 | Actual A=322 B=321 V=1
+"sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: started at 75000ps failed at 85000ps
+	Offending '(emg_a_out == (($signed($past(emg_a_in)) < 0) ? (-$signed({$past(emg_a_in[(WIDTH - 1)]), $past(emg_a_in)})) : $unsigned($past(emg_a_in))))'
+Error: "sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: at time 85000 ps
+Channel A rectification mismatch
+Error: "tb/tb_emg_rectifier.sv", 56: tb_emg_rectifier.compare: at time 86000 ps
+FAIL: Both zero | Expected A=0 B=0 V=1 | Actual A=1 B=0 V=1
+"sva/emg_rectifier_sva.sv", 28: tb_emg_rectifier.dut.sva_inst.ap_rectify_a: started at 85000ps failed at 95000ps
+[Repeated failure lines omitted. Final summary follows.]
+TEST SUMMARY: 2 PASS, 113 FAIL
+Rectifier verification FAILED

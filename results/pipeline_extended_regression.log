@@ -1,0 +1,22 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+PASS: Baseline REST               A=0 B=0 CMD=00
+PASS: FLEX detection latency = 2.984 ms
+PASS: A active -> FLEX            A=240 B=0 CMD=01
+PASS: EXTEND detection latency = 22.984 ms
+PASS: B active -> EXTEND          A=2 B=240 CMD=10
+PASS: Return to REST              A=0 B=0 CMD=00
+PASS: Balanced dual activation    A=193 B=193 CMD=00
+PASS: A dominant with crosstalk   A=242 B=98 CMD=01
+PASS: B dominant with crosstalk   A=98 B=241 CMD=10
+PASS: Final REST                  A=0 B=0 CMD=00
+PASS: ADC channel balance A=2700 B=2700
+PASS: paired decision count=2700
+========== EXTENDED EMG REGRESSION ==========
+Scenario/metric checks: 12 PASS
+All reported failures: 0
+Per-decision classifications checked: 2700
+FLEX latency:   2.984 ms
+EXTEND latency: 22.984 ms
+Clock: 64 kHz; nominal ADC rate: 2 kS/s/ch
+=============================================
+@@@EXTENDED_PASS

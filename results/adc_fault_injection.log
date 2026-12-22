@@ -1,0 +1,32 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 131000 ps
+FAIL: A minimum | Expected CH=0 DATA=0 V=1 | Actual CH=0 DATA=1 V=1
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 141000 ps
+FAIL: A minimum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 151000 ps
+FAIL: A minimum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 161000 ps
+FAIL: A minimum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 171000 ps
+FAIL: A minimum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 181000 ps
+FAIL: A minimum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 191000 ps
+FAIL: B maximum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 201000 ps
+FAIL: B maximum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 211000 ps
+FAIL: B maximum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 221000 ps
+FAIL: B maximum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 231000 ps
+FAIL: B maximum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 241000 ps
+FAIL: B maximum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 251000 ps
+FAIL: B maximum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+Error: "tb/tb_adc_serial_receiver.sv", 55: tb_adc_serial_receiver.compare: at time 261000 ps
+FAIL: B maximum | Expected CH=0 DATA=0 V=0 | Actual CH=0 DATA=1 V=0
+[Repeated failure lines omitted. Final summary follows.]
+ADC RECEIVER: 23 PASS, 1763 FAIL
+ADC receiver verification FAILED

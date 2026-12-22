@@ -1,0 +1,42 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+STATE REST: command=00 target=512 pos=512 safe=0 decisions=180
+PASS: REST command
+PASS: REST target
+PASS: REST no fault
+PASS: REST position within 1pct FS
+STATE FLEX: command=01 target=768 pos=766 safe=0 decisions=1080
+PASS: FLEX command
+PASS: FLEX target
+PASS: FLEX no fault
+PASS: FLEX position within 1pct FS
+PASS: Motor moved toward FLEX target
+STATE EXTEND: command=10 target=256 pos=258 safe=0 decisions=2480
+PASS: EXTEND command
+PASS: EXTEND target
+PASS: EXTEND no fault
+PASS: EXTEND position within 1pct FS
+PASS: Motor moved toward EXTEND target
+STATE RETURN REST: command=00 target=512 pos=508 safe=0 decisions=3380
+PASS: RETURN REST command
+PASS: RETURN REST target
+PASS: RETURN REST no fault
+PASS: RETURN REST position within 1pct FS
+PASS: Immediate external fault shutdown
+PASS: Fault remains latched
+PASS: Fault clears after recovery
+PASS: Watchdog detects missing frames
+PASS: Watchdog forces PWM shutdown
+PASS: Watchdog clears after ADC resumes
+PASS: Watchdog fault stays latched
+PASS: Watchdog recovery allows fault clear
+PASS: Hard limit triggers immediate shutdown
+PASS: Hard limit cannot be cleared while active
+PASS: Hard limit condition removed
+PASS: Hard limit latch clears after recovery
+========== FULL DIGITAL TOP ==========
+PASS checks: 30
+FAIL checks: 0
+Paired decisions observed: 3395
+Final position: 512
+======================================
+@@@FULL_DIGITAL_PASS

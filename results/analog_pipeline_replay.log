@@ -1,0 +1,32 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+ADC PASS 0: CH=1 DATA=448
+ADC PASS 1: CH=0 DATA=582
+ADC PASS 2: CH=1 DATA=406
+DECISION 1: A_ENV=1 B_ENV=2 EXPECT=00 ACTUAL=00
+ADC PASS 3: CH=0 DATA=594
+ADC PASS 4: CH=1 DATA=399
+DECISION 2: A_ENV=2 B_ENV=3 EXPECT=00 ACTUAL=00
+ADC PASS 5: CH=0 DATA=596
+ADC PASS 6: CH=1 DATA=398
+DECISION 3: A_ENV=3 B_ENV=5 EXPECT=00 ACTUAL=00
+ADC PASS 7: CH=0 DATA=597
+ADC PASS 8: CH=1 DATA=398
+DECISION 4: A_ENV=4 B_ENV=6 EXPECT=00 ACTUAL=00
+ADC PASS 9: CH=0 DATA=597
+========= ANALOG PIPELINE REPLAY =========
+Waveform rows: 16001
+ADC received: 10 / 10
+ADC correct: 10
+Channel A frames: 5
+Channel B frames: 5
+Filter outputs: 10
+Rectifier outputs: 10
+Smoother outputs: 10
+Paired decisions: 4
+Decision checks: 4
+Final envelope A: 5
+Final envelope B: 6
+Final command: 00
+Failures: 0
+=========================================
+@@@ANALOG_PIPELINE_REPLAY_PASS

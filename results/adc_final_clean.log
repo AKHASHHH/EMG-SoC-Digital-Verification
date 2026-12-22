@@ -1,0 +1,116 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+PASS: A minimum | CH=0 DATA=0 VALID=1
+PASS: B maximum | CH=1 DATA=1023 VALID=1
+PASS: A midscale | CH=0 DATA=512 VALID=1
+PASS: B below midscale | CH=1 DATA=511 VALID=1
+PASS: A one | CH=0 DATA=1 VALID=1
+PASS: B two | CH=1 DATA=2 VALID=1
+PASS: A pattern | CH=0 DATA=341 VALID=1
+PASS: B pattern | CH=1 DATA=682 VALID=1
+PASS: Restart after unexpected FS | CH=1 DATA=777 VALID=1
+PASS: Recovery after reset | CH=0 DATA=246 VALID=1
+PASS: Next channel after reset | CH=1 DATA=888 VALID=1
+PASS: Random frame 0 | CH=0 DATA=184 VALID=1
+PASS: Random frame 1 | CH=1 DATA=882 VALID=1
+PASS: Random frame 2 | CH=0 DATA=407 VALID=1
+PASS: Random frame 3 | CH=1 DATA=713 VALID=1
+PASS: Random frame 4 | CH=0 DATA=380 VALID=1
+PASS: Random frame 5 | CH=1 DATA=769 VALID=1
+PASS: Random frame 6 | CH=0 DATA=903 VALID=1
+PASS: Random frame 7 | CH=1 DATA=893 VALID=1
+PASS: Random frame 8 | CH=0 DATA=492 VALID=1
+PASS: Random frame 9 | CH=1 DATA=662 VALID=1
+PASS: Random frame 10 | CH=0 DATA=71 VALID=1
+PASS: Random frame 11 | CH=1 DATA=567 VALID=1
+PASS: Random frame 12 | CH=0 DATA=872 VALID=1
+PASS: Random frame 13 | CH=1 DATA=627 VALID=1
+PASS: Random frame 14 | CH=0 DATA=63 VALID=1
+PASS: Random frame 15 | CH=1 DATA=240 VALID=1
+PASS: Random frame 16 | CH=0 DATA=717 VALID=1
+PASS: Random frame 17 | CH=1 DATA=146 VALID=1
+PASS: Random frame 18 | CH=0 DATA=338 VALID=1
+PASS: Random frame 19 | CH=1 DATA=839 VALID=1
+PASS: Random frame 20 | CH=0 DATA=459 VALID=1
+PASS: Random frame 21 | CH=1 DATA=835 VALID=1
+PASS: Random frame 22 | CH=0 DATA=927 VALID=1
+PASS: Random frame 23 | CH=1 DATA=410 VALID=1
+PASS: Random frame 24 | CH=0 DATA=721 VALID=1
+PASS: Random frame 25 | CH=1 DATA=175 VALID=1
+PASS: Random frame 26 | CH=0 DATA=990 VALID=1
+PASS: Random frame 27 | CH=1 DATA=916 VALID=1
+PASS: Random frame 28 | CH=0 DATA=350 VALID=1
+PASS: Random frame 29 | CH=1 DATA=5 VALID=1
+PASS: Random frame 30 | CH=0 DATA=471 VALID=1
+PASS: Random frame 31 | CH=1 DATA=480 VALID=1
+PASS: Random frame 32 | CH=0 DATA=402 VALID=1
+PASS: Random frame 33 | CH=1 DATA=156 VALID=1
+PASS: Random frame 34 | CH=0 DATA=497 VALID=1
+PASS: Random frame 35 | CH=1 DATA=609 VALID=1
+PASS: Random frame 36 | CH=0 DATA=862 VALID=1
+PASS: Random frame 37 | CH=1 DATA=182 VALID=1
+PASS: Random frame 38 | CH=0 DATA=679 VALID=1
+PASS: Random frame 39 | CH=1 DATA=645 VALID=1
+PASS: Random frame 40 | CH=0 DATA=890 VALID=1
+PASS: Random frame 41 | CH=1 DATA=1010 VALID=1
+PASS: Random frame 42 | CH=0 DATA=245 VALID=1
+PASS: Random frame 43 | CH=1 DATA=375 VALID=1
+PASS: Random frame 44 | CH=0 DATA=392 VALID=1
+PASS: Random frame 45 | CH=1 DATA=589 VALID=1
+PASS: Random frame 46 | CH=0 DATA=1021 VALID=1
+PASS: Random frame 47 | CH=1 DATA=556 VALID=1
+PASS: Random frame 48 | CH=0 DATA=58 VALID=1
+PASS: Random frame 49 | CH=1 DATA=794 VALID=1
+PASS: Random frame 50 | CH=0 DATA=251 VALID=1
+PASS: Random frame 51 | CH=1 DATA=552 VALID=1
+PASS: Random frame 52 | CH=0 DATA=326 VALID=1
+PASS: Random frame 53 | CH=1 DATA=298 VALID=1
+PASS: Random frame 54 | CH=0 DATA=337 VALID=1
+PASS: Random frame 55 | CH=1 DATA=934 VALID=1
+PASS: Random frame 56 | CH=0 DATA=245 VALID=1
+PASS: Random frame 57 | CH=1 DATA=619 VALID=1
+PASS: Random frame 58 | CH=0 DATA=231 VALID=1
+PASS: Random frame 59 | CH=1 DATA=198 VALID=1
+PASS: Random frame 60 | CH=0 DATA=154 VALID=1
+PASS: Random frame 61 | CH=1 DATA=347 VALID=1
+PASS: Random frame 62 | CH=0 DATA=94 VALID=1
+PASS: Random frame 63 | CH=1 DATA=536 VALID=1
+PASS: Random frame 64 | CH=0 DATA=46 VALID=1
+PASS: Random frame 65 | CH=1 DATA=855 VALID=1
+PASS: Random frame 66 | CH=0 DATA=537 VALID=1
+PASS: Random frame 67 | CH=1 DATA=1016 VALID=1
+PASS: Random frame 68 | CH=0 DATA=807 VALID=1
+PASS: Random frame 69 | CH=1 DATA=98 VALID=1
+PASS: Random frame 70 | CH=0 DATA=585 VALID=1
+PASS: Random frame 71 | CH=1 DATA=798 VALID=1
+PASS: Random frame 72 | CH=0 DATA=526 VALID=1
+PASS: Random frame 73 | CH=1 DATA=50 VALID=1
+PASS: Random frame 74 | CH=0 DATA=738 VALID=1
+PASS: Random frame 75 | CH=1 DATA=203 VALID=1
+PASS: Random frame 76 | CH=0 DATA=54 VALID=1
+PASS: Random frame 77 | CH=1 DATA=656 VALID=1
+PASS: Random frame 78 | CH=0 DATA=376 VALID=1
+PASS: Random frame 79 | CH=1 DATA=813 VALID=1
+PASS: Random frame 80 | CH=0 DATA=771 VALID=1
+PASS: Random frame 81 | CH=1 DATA=1021 VALID=1
+PASS: Random frame 82 | CH=0 DATA=552 VALID=1
+PASS: Random frame 83 | CH=1 DATA=333 VALID=1
+PASS: Random frame 84 | CH=0 DATA=813 VALID=1
+PASS: Random frame 85 | CH=1 DATA=227 VALID=1
+PASS: Random frame 86 | CH=0 DATA=388 VALID=1
+PASS: Random frame 87 | CH=1 DATA=428 VALID=1
+PASS: Random frame 88 | CH=0 DATA=679 VALID=1
+PASS: Random frame 89 | CH=1 DATA=656 VALID=1
+PASS: Random frame 90 | CH=0 DATA=367 VALID=1
+PASS: Random frame 91 | CH=1 DATA=180 VALID=1
+PASS: Random frame 92 | CH=0 DATA=602 VALID=1
+PASS: Random frame 93 | CH=1 DATA=425 VALID=1
+PASS: Random frame 94 | CH=0 DATA=839 VALID=1
+PASS: Random frame 95 | CH=1 DATA=347 VALID=1
+PASS: Random frame 96 | CH=0 DATA=998 VALID=1
+PASS: Random frame 97 | CH=1 DATA=781 VALID=1
+PASS: Random frame 98 | CH=0 DATA=311 VALID=1
+PASS: Random frame 99 | CH=1 DATA=137 VALID=1
+================================
+ADC RECEIVER: 1786 PASS, 0 FAIL
+================================
+ADC receiver verification PASSED

@@ -1,0 +1,51 @@
+# Archived test output (sanitized: tool banners, local paths and runtime diagnostics removed)
+UVM_INFO @ 0: reporter [RNTST] Running test emg_multi_uvm_test...
+UVM_INFO uvm/emg_multi_uvm_tb.sv(134) @ 0: uvm_test_top [STAGE_START] INITIAL_REST: 180 A/B pairs
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 92304688500: uvm_test_top [CHECK_PASS] INITIAL_REST: paired decisions=180 expected=180
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 92304688500: uvm_test_top [CHECK_PASS] INITIAL_REST: ADC frames=360 expected=360
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 92304688500: uvm_test_top [CHECK_PASS] INITIAL_REST: command=0 expected=0
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 92304688500: uvm_test_top [CHECK_PASS] INITIAL_REST: target=512 expected=512
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 92304688500: uvm_test_top [CHECK_PASS] INITIAL_REST: motor position=512 target=512
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 92304688500: uvm_test_top [CHECK_PASS] INITIAL_REST: no unexpected safety fault
+UVM_INFO uvm/emg_multi_uvm_tb.sv(185) @ 92304688500: uvm_test_top [STAGE_RESULT] INITIAL_REST command=0 target=512 actual=512 decisions=180
+UVM_INFO uvm/emg_multi_uvm_tb.sv(134) @ 92304688500: uvm_test_top [STAGE_START] FLEX: 900 A/B pairs
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 542429688500: uvm_test_top [CHECK_PASS] FLEX: paired decisions=1080 expected=1080
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 542429688500: uvm_test_top [CHECK_PASS] FLEX: ADC frames=2160 expected=2160
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 542429688500: uvm_test_top [CHECK_PASS] FLEX: command=1 expected=1
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 542429688500: uvm_test_top [CHECK_PASS] FLEX: target=768 expected=768
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 542429688500: uvm_test_top [CHECK_PASS] FLEX: motor position=766 target=768
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 542429688500: uvm_test_top [CHECK_PASS] FLEX: no unexpected safety fault
+UVM_INFO uvm/emg_multi_uvm_tb.sv(185) @ 542429688500: uvm_test_top [STAGE_RESULT] FLEX command=1 target=768 actual=766 decisions=1080
+UVM_INFO uvm/emg_multi_uvm_tb.sv(134) @ 542429688500: uvm_test_top [STAGE_START] EXTEND: 1400 A/B pairs
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1242554688500: uvm_test_top [CHECK_PASS] EXTEND: paired decisions=2480 expected=2480
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1242554688500: uvm_test_top [CHECK_PASS] EXTEND: ADC frames=4960 expected=4960
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1242554688500: uvm_test_top [CHECK_PASS] EXTEND: command=2 expected=2
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1242554688500: uvm_test_top [CHECK_PASS] EXTEND: target=256 expected=256
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1242554688500: uvm_test_top [CHECK_PASS] EXTEND: motor position=258 target=256
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1242554688500: uvm_test_top [CHECK_PASS] EXTEND: no unexpected safety fault
+UVM_INFO uvm/emg_multi_uvm_tb.sv(185) @ 1242554688500: uvm_test_top [STAGE_RESULT] EXTEND command=2 target=256 actual=258 decisions=2480
+UVM_INFO uvm/emg_multi_uvm_tb.sv(134) @ 1242554688500: uvm_test_top [STAGE_START] RETURN_REST: 900 A/B pairs
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1692679688500: uvm_test_top [CHECK_PASS] RETURN_REST: paired decisions=3380 expected=3380
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1692679688500: uvm_test_top [CHECK_PASS] RETURN_REST: ADC frames=6760 expected=6760
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1692679688500: uvm_test_top [CHECK_PASS] RETURN_REST: command=0 expected=0
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1692679688500: uvm_test_top [CHECK_PASS] RETURN_REST: target=512 expected=512
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1692679688500: uvm_test_top [CHECK_PASS] RETURN_REST: motor position=508 target=512
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1692679688500: uvm_test_top [CHECK_PASS] RETURN_REST: no unexpected safety fault
+UVM_INFO uvm/emg_multi_uvm_tb.sv(185) @ 1692679688500: uvm_test_top [STAGE_RESULT] RETURN_REST command=0 target=512 actual=508 decisions=3380
+UVM_INFO uvm/emg_multi_uvm_tb.sv(113) @ 1692679688500: uvm_test_top [CHECK_PASS] Movement command coverage=100.00%
+UVM_INFO uvm/emg_multi_uvm_tb.sv(217) @ 1692679688500: uvm_test_top [MULTI_UVM_SUMMARY] ADC=6760/6760 decisions=3380 checks=25 passed, 0 failed, command_coverage=100.00%
+UVM_INFO uvm/emg_full_uvm_tb.sv(349) @ 1692679688500: uvm_test_top.env.sb [ADC_UVM_PASS] 6760/6760 ADC frames correctly decoded
+--- UVM Report Summary ---
+** Report counts by severity
+UVM_INFO :   37
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[ADC_UVM_PASS]     1
+[CHECK_PASS]    25
+[MULTI_UVM_SUMMARY]     1
+[RNTST]     1
+[STAGE_RESULT]     4
+[STAGE_START]     4
+[TEST_DONE]     1
