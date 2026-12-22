@@ -1,0 +1,30 @@
+# Simulator builds and generated outputs
+simv*
+csrc/
+*.daidir/
+*.vdb/
+*.vpd
+*.fsdb
+*.vcd
+build/
+work/
+*.key
+*.swp
+# Foundry and physical implementation artifacts
+*.gds
+*.gds.gz
+*.oas
+*.def
+*.def.gz
+*.lef
+*.lib
+*.db
+*.spef
+*.sdf
+*.spice
+*.sp
+*.cdl
+*.rpt
+*.rep
+*.runset
+.env*
